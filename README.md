@@ -8,10 +8,10 @@ Information about menus, prices, location and opening hours is scattered, often 
 
 ## Documentation
 
-- [Feasibility study](docs/feasibility/feasibility-study.pdf)
-- [Technical specification](docs/requirements/technical-specification.pdf)
-- [UML diagrams and prototype](docs/uml/uml-diagrams.pdf)
-- [Data model, API, architecture](docs/architecture/architecture-and-api.pdf)
+- [Feasibility study](docs/feasibility/feasibility_study.docx)
+- [Technical specification](docs/requirements/technical_specification.docx)
+- [UML diagrams and prototype](docs/uml/uml_diagrams.docx)
+- [Data model, API, architecture](docs/architecture/architecture_and_api.docx)
 
 ## Build and Run
 
@@ -41,7 +41,7 @@ Information about menus, prices, location and opening hours is scattered, often 
 
 ### Getting Started
 
-1. Read the [technical specification](docs/requirements/technical-specification.pdf) and the [architecture document](docs/architecture/architecture-and-api.pdf).
+1. Read the [technical specification](docs/requirements/technical_specification.docx) and the [architecture document](docs/architecture/architecture_and_api.docx).
 2. Copy `config/.env.example` to `.env`. Never commit `.env`.
 3. Install [uv](https://docs.astral.sh/uv/) and run the backend locally (without Docker):
    ```bash
