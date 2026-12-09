@@ -8,6 +8,8 @@ Information about menus, prices, location and opening hours is scattered, often 
 
 ## Documentation
 
+- [Set of documentation](docs/Jadoc_docs.pdf)
+
 - [Feasibility study](docs/feasibility/feasibility_study.docx)
 - [Technical specification](docs/requirements/technical_specification.docx)
 - [UML diagrams and prototype](docs/uml/uml_diagrams.docx)
